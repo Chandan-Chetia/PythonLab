@@ -1,0 +1,21 @@
+# 4. Design a Python program that accepts a student’s personal and academic details and 
+# displays them in a well-formatted student information card.
+name = input("Enter student name: ")
+roll = input("Enter roll number: ")
+age = input("Enter age: ")
+course = input("Enter course: ")
+semester = input("Enter semester: ")
+phone = input("Enter phone number: ")
+email = input("Enter email: ")
+
+print("\n================================")
+print("       STUDENT INFORMATION")
+print("================================")
+print("Name       :", name)
+print("Roll No.   :", roll)
+print("Age        :", age)
+print("Course     :", course)
+print("Semester   :", semester)
+print("Phone      :", phone)
+print("Email      :", email)
+print("================================")
